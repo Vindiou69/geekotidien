@@ -1,6 +1,16 @@
 // Liste des éditions disponibles (la plus récente en premier). Mis à jour à chaque nouvelle édition.
 window.EDITION_INDEX = [
   {
+    "date": "2026-11-30",
+    "titres": [
+      "Claude crée vos applis",
+      "Starlink aurait servi l'Iran",
+      "1Password piraté",
+      "Smartphones : chute record",
+      "PS6 moins chère ?"
+    ]
+  },
+  {
     "date": "2026-11-27",
     "titres": [
       "Volvo teste AEON",
