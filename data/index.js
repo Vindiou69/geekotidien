@@ -1,6 +1,16 @@
 // Liste des éditions disponibles (la plus récente en premier). Mis à jour à chaque nouvelle édition.
 window.EDITION_INDEX = [
   {
+    "date": "2026-12-01",
+    "titres": [
+      "AWS Quick: suite bureautique",
+      "Imprimante 3D vivante",
+      "GTA VI numéro un",
+      "Atari Homebrew Awards annulés",
+      "Amodei réclame une loi"
+    ]
+  },
+  {
     "date": "2026-11-30",
     "titres": [
       "Claude crée vos applis",
