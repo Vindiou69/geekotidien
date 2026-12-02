@@ -1,6 +1,16 @@
 // Liste des éditions disponibles (la plus récente en premier). Mis à jour à chaque nouvelle édition.
 window.EDITION_INDEX = [
   {
+    "date": "2026-12-02",
+    "titres": [
+      "Oxygène martien sans chaleur",
+      "SpaceX évincé Golden Dome",
+      "Star Wars: Starfighter, trailer",
+      "Crocodile momifié 2500 ans",
+      "Z2RAM, mémoire ultra-rapide"
+    ]
+  },
+  {
     "date": "2026-12-01",
     "titres": [
       "AWS Quick: suite bureautique",
