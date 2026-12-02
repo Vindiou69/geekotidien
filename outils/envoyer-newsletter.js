@@ -143,11 +143,38 @@ function envoyerTest(mail, adresse) {
   console.log('Envoi d\'essai demandé :', JSON.stringify(resultat));
 }
 
+// Lecture seule (GET) : même authentification que appeler().
+function lire(chemin) {
+  const auth = process.env.MAILJET_API_KEY && process.env.MAILJET_API_SECRET
+    ? ['-u', `${process.env.MAILJET_API_KEY}:${process.env.MAILJET_API_SECRET}`]
+    : [];
+  const resultat = require('child_process').spawnSync('curl', [
+    '-sS', '-X', 'GET', API + chemin, ...auth, '-w', '\n%{http_code}'
+  ], { encoding: 'utf8', maxBuffer: 20 * 1024 * 1024 });
+  if (resultat.error || resultat.status !== 0) {
+    throw new Error(`Lecture Mailjet impossible sur ${chemin} : ${resultat.stderr || resultat.error}`);
+  }
+  const sortie = resultat.stdout;
+  const cut = sortie.lastIndexOf('\n');
+  const texte = sortie.slice(0, cut);
+  const code = Number(sortie.slice(cut + 1));
+  if (code < 200 || code >= 300) throw new Error(`Mailjet ${code} sur ${chemin} : ${texte}`);
+  return JSON.parse(texte);
+}
+
+// Anti-doublon : une campagne au titre « Geekotidien AAAA-MM-JJ » qui n'est pas un brouillon
+// signifie que l'édition a déjà été envoyée. En cas d'erreur de lecture, on n'envoie pas.
+function campagneDejaEnvoyee(date) {
+  const titre = `Geekotidien ${date}`;
+  const reponse = lire('/v3/REST/campaign?Limit=100');
+  return reponse.Data.some(c => c.Title === titre && c.Status !== 'Draft');
+}
+
 // Envoi réel : campagne vers la liste « Geekotidien ».
-function envoyerListe(mail, idListe) {
+function envoyerListe(mail, idListe, date) {
   const brouillon = appeler('/v3/REST/campaigndraft', {
     Subject: mail.sujet,
-    Title: mail.sujet,
+    Title: `Geekotidien ${date}`,
     SenderEmail: EXPEDITEUR.Email,
     SenderName: EXPEDITEUR.Name,
     Locale: 'fr_FR',
@@ -182,7 +209,11 @@ function principal() {
     }
     const idListe = process.env.MAILJET_LIST_ID;
     if (!idListe) throw new Error('Variable MAILJET_LIST_ID manquante');
-    envoyerListe(mail, idListe);
+    if (campagneDejaEnvoyee(edition.date)) {
+      console.log(`Édition ${edition.date} déjà envoyée à la liste : aucun nouvel envoi.`);
+      return;
+    }
+    envoyerListe(mail, idListe, edition.date);
     return;
   }
   throw new Error(`Mode inconnu : ${mode}`);
