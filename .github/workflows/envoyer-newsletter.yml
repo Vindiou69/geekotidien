@@ -1,11 +1,10 @@
 name: Envoyer la newsletter Geekotidien
 
-# Automatique : chaque jour de semaine à 8h30 (heure de Paris).
-# Deux horaires UTC pour suivre l'heure d'été et d'hiver ; seul celui qui tombe à 8h Paris agit.
+# Automatique : chaque jour de semaine vers 8h30 (heure de Paris). GitHub retarde souvent
+# les tâches planifiées : l'envoi est donc accepté entre 8h et 11h Paris (un seul déclenchement).
 # Manuel : onglet Actions > Run workflow (mode test ou liste).
 on:
   schedule:
-    - cron: '30 6 * * 1-5'
     - cron: '30 7 * * 1-5'
   workflow_dispatch:
     inputs:
@@ -49,8 +48,9 @@ jobs:
           CONFIRMER_MANUEL: ${{ inputs.confirmer }}
         run: |
           if [ "$EVENEMENT" = "schedule" ]; then
-            if [ "$(TZ=Europe/Paris date +%H)" != "08" ]; then
-              echo "Pas 8h à Paris : envoi ignoré à ce passage."
+            HEURE_PARIS=$(TZ=Europe/Paris date +%H)
+            if [ "$HEURE_PARIS" -lt 8 ] || [ "$HEURE_PARIS" -gt 11 ]; then
+              echo "Hors fenêtre d'envoi (8h-11h Paris, il est ${HEURE_PARIS}h) : envoi ignoré."
               echo "run=non" >> "$GITHUB_OUTPUT"; exit 0
             fi
             echo "mode=liste" >> "$GITHUB_OUTPUT"
