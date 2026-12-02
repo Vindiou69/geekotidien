@@ -162,12 +162,24 @@ function lire(chemin) {
   return JSON.parse(texte);
 }
 
-// Anti-doublon : une campagne au titre « Geekotidien AAAA-MM-JJ » qui n'est pas un brouillon
-// signifie que l'édition a déjà été envoyée. En cas d'erreur de lecture, on n'envoie pas.
+// Jour calendaire (AAAA-MM-JJ) à Paris pour une date ISO ; null si la date est invalide.
+function jourParis(valeur) {
+  if (!valeur) return null;
+  const d = new Date(valeur);
+  if (isNaN(d.getTime())) return null;
+  return d.toLocaleDateString('sv-SE', { timeZone: 'Europe/Paris' });
+}
+
+// Anti-doublon : une seule newsletter par jour. Bloque si une campagne non brouillon
+// existe déjà sous le titre « Geekotidien AAAA-MM-JJ » OU a été créée/envoyée aujourd'hui
+// (heure de Paris), quel que soit son titre. En cas d'erreur de lecture, on n'envoie pas.
 function campagneDejaEnvoyee(date) {
   const titre = `Geekotidien ${date}`;
+  const aujourdhui = jourParis(new Date());
   const reponse = lire('/v3/REST/campaign?Limit=100');
-  return reponse.Data.some(c => c.Title === titre && c.Status !== 'Draft');
+  return reponse.Data.some(c => c.Status !== 'Draft' && (
+    c.Title === titre || jourParis(c.SendStartAt || c.CreatedAt) === aujourdhui
+  ));
 }
 
 // Envoi réel : campagne vers la liste « Geekotidien ».
