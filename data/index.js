@@ -1,6 +1,16 @@
 // Liste des éditions disponibles (la plus récente en premier). Mis à jour à chaque nouvelle édition.
 window.EDITION_INDEX = [
   {
+    "date": "2026-12-03",
+    "titres": [
+      "Rayman Legends Retold",
+      "Plainte contre Gemini",
+      "Message par la gravité",
+      "Cyberattaque tablettes Région Sud",
+      "ChatGPT et dette cognitive"
+    ]
+  },
+  {
     "date": "2026-12-02",
     "titres": [
       "Oxygène martien sans chaleur",
