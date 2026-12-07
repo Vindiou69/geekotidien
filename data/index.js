@@ -1,6 +1,16 @@
 // Liste des éditions disponibles (la plus récente en premier). Mis à jour à chaque nouvelle édition.
 window.EDITION_INDEX = [
   {
+    "date": "2026-12-07",
+    "titres": [
+      "Micromania rachète vos jeux",
+      "Casque lit vos lèvres",
+      "Un implant fait rechanter",
+      "Barrages : l'axe terrestre dévié",
+      "Cryptographie : appel à migrer"
+    ]
+  },
+  {
     "date": "2026-12-04",
     "titres": [
       "Iron Man se montre",
