@@ -1,6 +1,16 @@
 // Liste des éditions disponibles (la plus récente en premier). Mis à jour à chaque nouvelle édition.
 window.EDITION_INDEX = [
   {
+    "date": "2026-12-08",
+    "titres": [
+      "Emperador vise Nestlé",
+      "Spider-Verse : première bande-annonce",
+      "Jouets IA sous pression",
+      "Implant invisible à Tours",
+      "Fortnite bat son record"
+    ]
+  },
+  {
     "date": "2026-12-07",
     "titres": [
       "Micromania rachète vos jeux",
