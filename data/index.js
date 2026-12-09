@@ -1,6 +1,16 @@
 // Liste des éditions disponibles (la plus récente en premier). Mis à jour à chaque nouvelle édition.
 window.EDITION_INDEX = [
   {
+    "date": "2026-12-09",
+    "titres": [
+      "Frank Miller est mort",
+      "Harry Potter : dernier trailer",
+      "Google lance Nano Banana 3",
+      "Muse de Meta arrive",
+      "YouTube contre la musique IA"
+    ]
+  },
+  {
     "date": "2026-12-08",
     "titres": [
       "Emperador vise Nestlé",
