@@ -1,6 +1,16 @@
 // Liste des éditions disponibles (la plus récente en premier). Mis à jour à chaque nouvelle édition.
 window.EDITION_INDEX = [
   {
+    "date": "2026-12-10",
+    "titres": [
+      "Valve face à son procès",
+      "Un candidat planète naine",
+      "Alpöge annonce huit résultats",
+      "Faille Telegram via vocal",
+      "Huang et les puces"
+    ]
+  },
+  {
     "date": "2026-12-09",
     "titres": [
       "Frank Miller est mort",
