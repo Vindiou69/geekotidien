@@ -1,6 +1,16 @@
 // Liste des éditions disponibles (la plus récente en premier). Mis à jour à chaque nouvelle édition.
 window.EDITION_INDEX = [
   {
+    "date": "2026-12-14",
+    "titres": [
+      "Le « neuralese » inquiète",
+      "Fallout Shelter en téléréalité",
+      "The Witcher 4 : 1M wishlists",
+      "Le vol des roches lunaires",
+      "De l'eau liquide sur Mars ?"
+    ]
+  },
+  {
     "date": "2026-12-11",
     "titres": [
       "Euro numérique : accord UE",
