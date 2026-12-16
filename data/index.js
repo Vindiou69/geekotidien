@@ -1,6 +1,16 @@
 // Liste des éditions disponibles (la plus récente en premier). Mis à jour à chaque nouvelle édition.
 window.EDITION_INDEX = [
   {
+    "date": "2026-12-16",
+    "titres": [
+      "OpenAI lance Skydive",
+      "OpenAI affirme avoir démontré Beal",
+      "AVC : fenêtre repoussée à 72 h",
+      "Nintendo Direct Metroid Ravenous",
+      "BrixHub : serveurs fermés"
+    ]
+  },
+  {
     "date": "2026-12-15",
     "titres": [
       "BedROP: Switch 2 jailbreakée",

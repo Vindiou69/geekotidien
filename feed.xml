@@ -7,6 +7,41 @@
     <language>fr-FR</language>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://geekotidien.fr/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>OpenAI lance Skydive</title>
+      <link>https://geekotidien.fr/n/2026-12-16-1.html</link>
+      <guid isPermaLink="true">https://geekotidien.fr/n/2026-12-16-1.html</guid>
+      <pubDate>Wed, 16 Dec 2026 07:00:00 GMT</pubDate>
+      <description>ChatGPT contrôle l'ordinateur à la voix ou au clavier, d'abord sur macOS</description>
+    </item>
+    <item>
+      <title>OpenAI affirme avoir démontré Beal</title>
+      <link>https://geekotidien.fr/n/2026-12-16-2.html</link>
+      <guid isPermaLink="true">https://geekotidien.fr/n/2026-12-16-2.html</guid>
+      <pubDate>Wed, 16 Dec 2026 07:00:00 GMT</pubDate>
+      <description>OpenAI a publié sur GitHub quatre manuscrits, dont un sur la conjecture de Beal</description>
+    </item>
+    <item>
+      <title>AVC : fenêtre repoussée à 72 h</title>
+      <link>https://geekotidien.fr/n/2026-12-16-3.html</link>
+      <guid isPermaLink="true">https://geekotidien.fr/n/2026-12-16-3.html</guid>
+      <pubDate>Wed, 16 Dec 2026 07:00:00 GMT</pubDate>
+      <description>Une étude menée en Chine teste la thrombectomie jusqu'à 72 heures après les symptômes</description>
+    </item>
+    <item>
+      <title>Nintendo Direct Metroid Ravenous</title>
+      <link>https://geekotidien.fr/n/2026-12-16-4.html</link>
+      <guid isPermaLink="true">https://geekotidien.fr/n/2026-12-16-4.html</guid>
+      <pubDate>Wed, 16 Dec 2026 07:00:00 GMT</pubDate>
+      <description>Le premier Direct de 2027 sera consacré à Metroid Ravenous, sorti le 28 janvier 2027</description>
+    </item>
+    <item>
+      <title>BrixHub : serveurs fermés</title>
+      <link>https://geekotidien.fr/n/2026-12-16-5.html</link>
+      <guid isPermaLink="true">https://geekotidien.fr/n/2026-12-16-5.html</guid>
+      <pubDate>Wed, 16 Dec 2026 07:00:00 GMT</pubDate>
+      <description>Le site, qui revendait l'accès à des données personnelles volées, ne répond plus</description>
+    </item>
+    <item>
       <title>BedROP: Switch 2 jailbreakée</title>
       <link>https://geekotidien.fr/n/2026-12-15-1.html</link>
       <guid isPermaLink="true">https://geekotidien.fr/n/2026-12-15-1.html</guid>
