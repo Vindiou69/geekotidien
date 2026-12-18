@@ -1,6 +1,16 @@
 // Liste des éditions disponibles (la plus récente en premier). Mis à jour à chaque nouvelle édition.
 window.EDITION_INDEX = [
   {
+    "date": "2026-12-18",
+    "titres": [
+      "Cyberpunk arrive sur Netflix",
+      "TikTok visé par l'UE",
+      "Boycott d'un mathématicien d'Anthropic",
+      "Squadron 42 a une date",
+      "Harry Potter : premières réactions"
+    ]
+  },
+  {
     "date": "2026-12-17",
     "titres": [
       "Siri AI débarque en France",
