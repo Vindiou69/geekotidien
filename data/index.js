@@ -1,6 +1,16 @@
 // Liste des éditions disponibles (la plus récente en premier). Mis à jour à chaque nouvelle édition.
 window.EDITION_INDEX = [
   {
+    "date": "2026-12-21",
+    "titres": [
+      "One Piece : dernière ligne droite",
+      "Bercy piraté via Microsoft",
+      "Gemini Helium débarque gratuitement",
+      "Camion sans chauffeur chez Ikea",
+      "SFR : rachat signé par trois opérateurs"
+    ]
+  },
+  {
     "date": "2026-12-18",
     "titres": [
       "Cyberpunk arrive sur Netflix",
