@@ -1,6 +1,16 @@
 // Liste des éditions disponibles (la plus récente en premier). Mis à jour à chaque nouvelle édition.
 window.EDITION_INDEX = [
   {
+    "date": "2026-12-22",
+    "titres": [
+      "OpenAI lance GPT-Ada",
+      "Zelda : Direct du film",
+      "Avengers: Doomsday bat un record",
+      "Deezer masque la musique IA",
+      "Robots au sommet du Taï"
+    ]
+  },
+  {
     "date": "2026-12-21",
     "titres": [
       "One Piece : dernière ligne droite",
