@@ -7,6 +7,41 @@
     <language>fr-FR</language>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://geekotidien.fr/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Zelda : première bande-annonce</title>
+      <link>https://geekotidien.fr/n/2026-12-23-1.html</link>
+      <guid isPermaLink="true">https://geekotidien.fr/n/2026-12-23-1.html</guid>
+      <pubDate>Wed, 23 Dec 2026 07:00:00 GMT</pubDate>
+      <description>Première bande-annonce du film, diffusée lors d'un Nintendo Direct</description>
+    </item>
+    <item>
+      <title>Un mini-univers de 24 000 atomes</title>
+      <link>https://geekotidien.fr/n/2026-12-23-2.html</link>
+      <guid isPermaLink="true">https://geekotidien.fr/n/2026-12-23-2.html</guid>
+      <pubDate>Wed, 23 Dec 2026 07:00:00 GMT</pubDate>
+      <description>Une expérience sur des atomes de rubidium interroge la nature du temps</description>
+    </item>
+    <item>
+      <title>Claude Opus 5.6 et refus</title>
+      <link>https://geekotidien.fr/n/2026-12-23-3.html</link>
+      <guid isPermaLink="true">https://geekotidien.fr/n/2026-12-23-3.html</guid>
+      <pubDate>Wed, 23 Dec 2026 07:00:00 GMT</pubDate>
+      <description>Des utilisateurs signalent des refus, Anthropic évoque moins de 0,1 % des sessions</description>
+    </item>
+    <item>
+      <title>Meta accusée de piratage</title>
+      <link>https://geekotidien.fr/n/2026-12-23-4.html</link>
+      <guid isPermaLink="true">https://geekotidien.fr/n/2026-12-23-4.html</guid>
+      <pubDate>Wed, 23 Dec 2026 07:00:00 GMT</pubDate>
+      <description>Des plaignants accusent Meta d'avoir distribué des ouvrages piratés via BitTorrent</description>
+    </item>
+    <item>
+      <title>Un indé quitte l'industrie</title>
+      <link>https://geekotidien.fr/n/2026-12-23-5.html</link>
+      <guid isPermaLink="true">https://geekotidien.fr/n/2026-12-23-5.html</guid>
+      <pubDate>Wed, 23 Dec 2026 07:00:00 GMT</pubDate>
+      <description>Le développeur de SPGP annonce son départ après la sortie d'un clone gratuit</description>
+    </item>
+    <item>
       <title>OpenAI lance GPT-Ada</title>
       <link>https://geekotidien.fr/n/2026-12-22-1.html</link>
       <guid isPermaLink="true">https://geekotidien.fr/n/2026-12-22-1.html</guid>

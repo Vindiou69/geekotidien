@@ -1,6 +1,16 @@
 // Liste des éditions disponibles (la plus récente en premier). Mis à jour à chaque nouvelle édition.
 window.EDITION_INDEX = [
   {
+    "date": "2026-12-23",
+    "titres": [
+      "Zelda : première bande-annonce",
+      "Un mini-univers de 24 000 atomes",
+      "Claude Opus 5.6 et refus",
+      "Meta accusée de piratage",
+      "Un indé quitte l'industrie"
+    ]
+  },
+  {
     "date": "2026-12-22",
     "titres": [
       "OpenAI lance GPT-Ada",
