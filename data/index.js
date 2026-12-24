@@ -1,6 +1,16 @@
 // Liste des éditions disponibles (la plus récente en premier). Mis à jour à chaque nouvelle édition.
 window.EDITION_INDEX = [
   {
+    "date": "2026-12-24",
+    "titres": [
+      "Steelslayer, DLC de Silksong",
+      "OpenAI crée deux jeux",
+      "Clint Eastwood est mort",
+      "Chantier d'Anthropic à l'arrêt",
+      "Carte 3D d'un cerveau"
+    ]
+  },
+  {
     "date": "2026-12-23",
     "titres": [
       "Zelda : première bande-annonce",
