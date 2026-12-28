@@ -1,6 +1,16 @@
 // Liste des éditions disponibles (la plus récente en premier). Mis à jour à chaque nouvelle édition.
 window.EDITION_INDEX = [
   {
+    "date": "2026-12-28",
+    "titres": [
+      "Amendes.gouv.fr : paiement suspendu",
+      "Flash nucléaire sur Apollo 8 ?",
+      "Retroid Pocket Flip 3",
+      "Mistral AI : intrusion confirmée",
+      "Intergalactic viserait fin 2027"
+    ]
+  },
+  {
     "date": "2026-12-24",
     "titres": [
       "Steelslayer, DLC de Silksong",
