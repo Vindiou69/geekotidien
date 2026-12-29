@@ -1,6 +1,16 @@
 // Liste des éditions disponibles (la plus récente en premier). Mis à jour à chaque nouvelle édition.
 window.EDITION_INDEX = [
   {
+    "date": "2026-12-29",
+    "titres": [
+      "Harry Potter cartonne au Royaume-Uni",
+      "400 robots font la vaisselle",
+      "Avion spatial chinois photographié",
+      "Nvidia vise l'IA de pointe",
+      "Take-Two dépose SixM"
+    ]
+  },
+  {
     "date": "2026-12-28",
     "titres": [
       "Amendes.gouv.fr : paiement suspendu",
