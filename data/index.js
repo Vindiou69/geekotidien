@@ -1,6 +1,16 @@
 // Liste des éditions disponibles (la plus récente en premier). Mis à jour à chaque nouvelle édition.
 window.EDITION_INDEX = [
   {
+    "date": "2026-12-30",
+    "titres": [
+      "Chien Chaud, clavier hot-dog",
+      "Gemini : règles plus strictes",
+      "PlayStation et données IA",
+      "Leica dévoile Maestro Project",
+      "Module caché retiré de Claude"
+    ]
+  },
+  {
     "date": "2026-12-29",
     "titres": [
       "Harry Potter cartonne au Royaume-Uni",
