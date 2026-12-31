@@ -1,6 +1,16 @@
 // Liste des éditions disponibles (la plus récente en premier). Mis à jour à chaque nouvelle édition.
 window.EDITION_INDEX = [
   {
+    "date": "2026-12-31",
+    "titres": [
+      "Code de Gemini 4 volé",
+      "Assemblée nationale piratée",
+      "Internet sur la Lune",
+      "Lunettes Meta interdites",
+      "Console Evangelion"
+    ]
+  },
+  {
     "date": "2026-12-30",
     "titres": [
       "Chien Chaud, clavier hot-dog",
