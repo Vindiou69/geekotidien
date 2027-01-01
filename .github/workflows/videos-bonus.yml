@@ -1,0 +1,38 @@
+name: Vidéos bonus YouTube
+
+on:
+  schedule:
+    - cron: "37 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: videos-bonus
+
+jobs:
+  mise-a-jour:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Lire la chaîne YouTube
+        run: node outils/videos-bonus.js
+      - name: Publier si la liste a changé
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- data/videos.js; then
+            echo "Rien à publier."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/videos.js
+          git commit -m "Met à jour les vidéos bonus"
+          git pull --rebase origin main
+          git push origin HEAD:main
+          # Un envoi fait par ce programme ne relance pas le site tout seul : on le demande.
+          gh api -X POST "repos/${{ github.repository }}/pages/builds"
