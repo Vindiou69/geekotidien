@@ -414,14 +414,31 @@
   function montrerVideos() {
     if (zoneVideos) zoneVideos.hidden = !vueNews || !zoneVideos.querySelector(".video:not([hidden])");
   }
+  // Coupe les sous-titres automatiques au lancement. Le bouton CC du lecteur permet de les remettre.
+  var YT = "https://www.youtube-nocookie.com";
+  function sansSousTitres(f) {
+    var coupes = 0;
+    function envoyer(o) { if (f.contentWindow) f.contentWindow.postMessage(JSON.stringify(o), YT); }
+    function couper() { envoyer({ event: "command", func: "setOption", args: ["captions", "track", {}] }); }
+    function ecouter(e) {
+      if (e.origin !== YT || e.source !== f.contentWindow) return;
+      var m; try { m = JSON.parse(e.data); } catch (x) { return; }
+      // Le lecteur annonce que les sous-titres sont chargés : on choisit « aucune piste », au lancement seulement.
+      if (m.event === "apiInfoDelivery" && coupes < 1) { coupes++; couper(); }
+    }
+    window.addEventListener("message", ecouter);
+    lecteur.addEventListener("close", function () { window.removeEventListener("message", ecouter); }, { once: true });
+    envoyer({ event: "listening", id: 1, channel: "widget" });
+  }
   function lireVideo(v) {
     lecteurContenu.textContent = "";
     var f = document.createElement("iframe");
-    f.src = "https://www.youtube-nocookie.com/embed/" + v.id + "?autoplay=1&playsinline=1&rel=0";
+    f.src = "https://www.youtube-nocookie.com/embed/" + v.id + "?autoplay=1&playsinline=1&rel=0&enablejsapi=1&origin=" + encodeURIComponent(location.origin);
     f.title = v.titre;
     f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
     f.allowFullscreen = true;
     f.referrerPolicy = "strict-origin-when-cross-origin";
+    f.onload = function () { sansSousTitres(f); };
     lecteurContenu.appendChild(f);
     var a = el("a", "Voir sur YouTube", "lecteur-lien");
     a.href = "https://www.youtube.com/shorts/" + v.id; a.target = "_blank"; a.rel = "noopener noreferrer";
