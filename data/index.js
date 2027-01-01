@@ -1,6 +1,16 @@
 // Liste des éditions disponibles (la plus récente en premier). Mis à jour à chaque nouvelle édition.
 window.EDITION_INDEX = [
   {
+    "date": "2027-01-01",
+    "titres": [
+      "Virements en pause",
+      "Faille sur 239 PC Asus",
+      "500 articles suspects",
+      "Une IA lit le cœur",
+      "Payé en cartes Pokémon"
+    ]
+  },
+  {
     "date": "2026-12-31",
     "titres": [
       "Code de Gemini 4 volé",

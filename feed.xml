@@ -7,6 +7,41 @@
     <language>fr-FR</language>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://geekotidien.fr/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Virements en pause</title>
+      <link>https://geekotidien.fr/n/2027-01-01-1.html</link>
+      <guid isPermaLink="true">https://geekotidien.fr/n/2027-01-01-1.html</guid>
+      <pubDate>Fri, 01 Jan 2027 07:00:00 GMT</pubDate>
+      <description>Pas de virements classiques du 1er au 3 janvier, sauf exceptions</description>
+    </item>
+    <item>
+      <title>Faille sur 239 PC Asus</title>
+      <link>https://geekotidien.fr/n/2027-01-01-2.html</link>
+      <guid isPermaLink="true">https://geekotidien.fr/n/2027-01-01-2.html</guid>
+      <pubDate>Fri, 01 Jan 2027 07:00:00 GMT</pubDate>
+      <description>Asus ne corrigera pas une faille touchant 239 modèles anciens</description>
+    </item>
+    <item>
+      <title>500 articles suspects</title>
+      <link>https://geekotidien.fr/n/2027-01-01-3.html</link>
+      <guid isPermaLink="true">https://geekotidien.fr/n/2027-01-01-3.html</guid>
+      <pubDate>Fri, 01 Jan 2027 07:00:00 GMT</pubDate>
+      <description>Des données suspectes signalées dans environ 500 articles scientifiques</description>
+    </item>
+    <item>
+      <title>Une IA lit le cœur</title>
+      <link>https://geekotidien.fr/n/2027-01-01-4.html</link>
+      <guid isPermaLink="true">https://geekotidien.fr/n/2027-01-01-4.html</guid>
+      <pubDate>Fri, 01 Jan 2027 07:00:00 GMT</pubDate>
+      <description>Un scanner cardiaque de routine, une IA et un risque estimé des années à l'avance</description>
+    </item>
+    <item>
+      <title>Payé en cartes Pokémon</title>
+      <link>https://geekotidien.fr/n/2027-01-01-5.html</link>
+      <guid isPermaLink="true">https://geekotidien.fr/n/2027-01-01-5.html</guid>
+      <pubDate>Fri, 01 Jan 2027 07:00:00 GMT</pubDate>
+      <description>Un dentiste mexicain accepte une partie du paiement en cartes Pokémon</description>
+    </item>
+    <item>
       <title>Code de Gemini 4 volé</title>
       <link>https://geekotidien.fr/n/2026-12-31-1.html</link>
       <guid isPermaLink="true">https://geekotidien.fr/n/2026-12-31-1.html</guid>
