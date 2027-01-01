@@ -4,21 +4,21 @@
 <meta charset="utf-8">
 <title>Geekotidien · les news tech et geek du jour</title>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="description" content="Les news tech et geek du jour, du lundi au vendredi, sélectionnées chaque matin.">
+<meta name="description" content="Les news tech et geek du jour, tous les jours, week-end compris.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Geekotidien">
 <meta property="og:title" content="Geekotidien">
-<meta property="og:description" content="Les news tech et geek du jour, du lundi au vendredi, sélectionnées chaque matin.">
+<meta property="og:description" content="Les news tech et geek du jour, tous les jours, week-end compris.">
 <meta property="og:url" content="https://geekotidien.fr/">
 <meta property="og:image" content="https://geekotidien.fr/geekotidien-logo.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://geekotidien.fr/">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Geekotidien","url":"https://geekotidien.fr/","inLanguage":"fr-FR","description":"Les news tech et geek du jour, du lundi au vendredi, sélectionnées chaque matin."}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Geekotidien","url":"https://geekotidien.fr/","inLanguage":"fr-FR","description":"Les news tech et geek du jour, tous les jours, week-end compris."}</script>
 <link rel="alternate" type="application/rss+xml" title="Geekotidien" href="feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Space+Grotesk:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=28">
+<link rel="stylesheet" href="style.css?v=29">
 <link rel="icon" href="geekotidien-favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="geekotidien-logo.png">
 </head>
@@ -48,16 +48,20 @@
     </div>
   </header>
   <div class="intro">
-        <p class="lede">Les news tech et geek du jour, du lundi au vendredi, sélectionnées chaque matin.</p>
+        <p class="lede">Les news tech et geek du jour, tous les jours, week-end compris.</p>
   </div>
   <nav class="onglets" id="onglets" aria-label="Navigation"></nav>
-  <p class="note-semaine">Pas d'édition le samedi et le dimanche.</p>
   <div class="recherche-bloc">
     <input type="search" id="recherche" placeholder="Rechercher un mot (ex. TikTok, Claude)…" aria-label="Rechercher dans les news">
   </div>
   <h1 class="sr-only">Geekotidien : les news tech et geek du jour</h1>
   <section id="liste" aria-live="polite">
     <p class="empty">Chargement des news…</p>
+  </section>
+  <section id="videos" class="videos" aria-labelledby="videos-titre" hidden>
+    <h2 id="videos-titre">Vidéos bonus</h2>
+    <p class="lede">Astuces et petites histoires de la tech, en moins d'une minute.</p>
+    <div id="videos-liste" class="videos-liste"></div>
   </section>
   <footer class="contact">
     <p>Une question, une erreur à signaler ?</p>
@@ -71,10 +75,15 @@
   <button type="button" id="detail-fermer" class="detail-close" aria-label="Fermer">×</button>
   <div id="detail-contenu"></div>
 </dialog>
+<dialog id="lecteur" class="lecteur" aria-label="Vidéo bonus">
+  <button type="button" id="lecteur-fermer" class="detail-close" aria-label="Fermer">×</button>
+  <div id="lecteur-contenu"></div>
+</dialog>
 <script src="data/index.js"></script>
+<script src="data/videos.js"></script>
 <script src="config.js"></script>
 <script src="presence.js?v=3"></script>
-<script src="app.js?v=11"></script>
+<script src="app.js?v=12"></script>
 <script src="matrix.js"></script>
 </body>
 </html>

@@ -296,7 +296,6 @@
     sept_derniers().forEach(function (iso) {
       if (iso === aujourdhuiIso) return; // remplacé par « Aujourd'hui »
       var d = new Date(iso + "T12:00:00");
-      if (d.getDay() === 0 || d.getDay() === 6) return; // pas de news le week-end
       var libelle = d.toLocaleDateString("fr-FR", { weekday: "short", day: "numeric", month: "numeric" });
       if (publiees[iso]) {
         var a = document.createElement("a");
@@ -380,6 +379,7 @@
     var t = normaliser(terme.trim());
     if (!t) { route(); return; }
     setOnglet(null);
+    vueNews = false; montrerVideos();
     chargement("Recherche en cours…");
     Promise.all(index.map(function (e) {
       return charger(e.date).then(function (ed) {
@@ -405,8 +405,54 @@
     });
   }
 
+  // Vidéos bonus, sous les news. La miniature d'une vidéo non publique n'existe pas chez YouTube :
+  // il renvoie une petite image grise (120 px), et la carte reste alors cachée.
+  var zoneVideos = document.getElementById("videos");
+  var lecteur = document.getElementById("lecteur");
+  var lecteurContenu = document.getElementById("lecteur-contenu");
+  var vueNews = true;
+  function montrerVideos() {
+    if (zoneVideos) zoneVideos.hidden = !vueNews || !zoneVideos.querySelector(".video:not([hidden])");
+  }
+  function lireVideo(v) {
+    lecteurContenu.textContent = "";
+    var f = document.createElement("iframe");
+    f.src = "https://www.youtube-nocookie.com/embed/" + v.id + "?autoplay=1&playsinline=1&rel=0";
+    f.title = v.titre;
+    f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+    f.allowFullscreen = true;
+    f.referrerPolicy = "strict-origin-when-cross-origin";
+    lecteurContenu.appendChild(f);
+    var a = el("a", "Voir sur YouTube", "lecteur-lien");
+    a.href = "https://www.youtube.com/shorts/" + v.id; a.target = "_blank"; a.rel = "noopener noreferrer";
+    lecteurContenu.appendChild(a);
+    lecteur.showModal();
+  }
+  function dessinerVideos() {
+    var boite = document.getElementById("videos-liste");
+    if (!boite || !lecteur) return;
+    (window.VIDEOS_BONUS || []).forEach(function (v) {
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "video"; b.hidden = true;
+      b.setAttribute("aria-label", "Lire la vidéo : " + v.titre);
+      var img = document.createElement("img");
+      img.alt = "";
+      img.onload = function () { if (img.naturalWidth > 120) { b.hidden = false; montrerVideos(); } };
+      img.src = "https://i.ytimg.com/vi/" + v.id + "/sardefault.jpg";
+      b.appendChild(img);
+      b.appendChild(el("span", v.titre, "video-titre"));
+      b.addEventListener("click", function () { lireVideo(v); });
+      boite.appendChild(b);
+    });
+    document.getElementById("lecteur-fermer").addEventListener("click", function () { lecteur.close(); });
+    lecteur.addEventListener("click", function (e) { if (e.target === lecteur) lecteur.close(); });
+    // Vider le lecteur coupe le son à la fermeture.
+    lecteur.addEventListener("close", function () { lecteurContenu.textContent = ""; });
+  }
+
   function route() {
     var h = decodeURIComponent(location.hash.replace("#", ""));
+    vueNews = h !== "archives"; montrerVideos();
     if (h === "archives") { setOnglet(null, true); afficherArchives(); return; }
     // Lien direct vers une news : #AAAA-MM-JJ/n ouvre l'édition puis la news.
     var direct = /^(\d{4}-\d{2}-\d{2})\/(\d+)$/.exec(h);
@@ -444,5 +490,6 @@
   });
   window.addEventListener("hashchange", function () { champ.value = ""; route(); });
   dessinerOnglets();
+  dessinerVideos();
   route();
 })();
