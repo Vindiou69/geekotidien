@@ -1,6 +1,16 @@
 // Liste des éditions disponibles (la plus récente en premier). Mis à jour à chaque nouvelle édition.
 window.EDITION_INDEX = [
   {
+    "date": "2027-01-02",
+    "titres": [
+      "Démarches coupées",
+      "Grok 5 est lancé",
+      "Les IA perdent l'oreille",
+      "GTA 6 au tribunal",
+      "Des robots au foot"
+    ]
+  },
+  {
     "date": "2027-01-01",
     "titres": [
       "Virements en pause",
